@@ -1,0 +1,18 @@
+version: "3.8"
+
+services:
+  desiswad:
+    build: .
+    image: 88653/desiswad:v1
+    container_name: static_website
+    ports:
+      - "9070:80"
+
+
+
+
+
+  
+  
+
+
